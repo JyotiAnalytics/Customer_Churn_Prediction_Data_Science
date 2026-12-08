@@ -1,0 +1,25 @@
+CUSTOMER SEGMENTATION REPORT
+============================================================
+
+Dataset Shape: (7043, 21)
+Best Number of Clusters: 2
+
+CLUSTER PROFILE
+         Customer_Count  Average_Tenure  Average_MonthlyCharges  Average_TotalCharges
+Cluster                                                                              
+0                  4683           20.03                   52.17                869.31
+1                  2360           56.87                   89.76               5084.99
+
+CHURN DISTRIBUTION BY CLUSTER
+Churn       No    Yes
+Cluster              
+0        68.61  31.39
+1        83.09  16.91
+
+SILHOUETTE SCORES
+ K  Silhouette_Score
+ 2          0.479731
+ 3          0.451358
+ 4          0.471967
+ 5          0.443509
+ 6          0.437463

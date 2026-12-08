@@ -1,0 +1,10 @@
+TRAIN TEST SPLIT INFORMATION
+============================================================
+
+Total_Rows: 7043
+Training_Rows: 5634
+Testing_Rows: 1409
+Test_Size: 0.2
+Random_State: 42
+Training_Features: 64
+Testing_Features: 64

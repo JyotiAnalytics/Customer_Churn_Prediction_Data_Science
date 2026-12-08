@@ -1,0 +1,8 @@
+{
+    "project": "Customer Churn Prediction",
+    "best_model": "Tuned Random Forest",
+    "best_f1_score": 0.625,
+    "model_file": "final_churn_model.pkl",
+    "preprocessor_file": "final_preprocessor.pkl",
+    "pipeline_file": "final_churn_pipeline.pkl"
+}

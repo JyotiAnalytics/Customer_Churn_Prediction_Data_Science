@@ -1,0 +1,4 @@
+Feature,Q1,Q3,IQR,Lower_Bound,Upper_Bound,Outlier_Count,Outlier_Percentage
+tenure,9.0,55.0,46.0,-60.0,124.0,0,0.0
+MonthlyCharges,35.5,89.85,54.349999999999994,-46.02499999999999,171.375,0,0.0
+TotalCharges,402.225,3786.6,3384.375,-4674.3375,8863.1625,0,0.0

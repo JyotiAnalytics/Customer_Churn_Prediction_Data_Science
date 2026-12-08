@@ -1,0 +1,4 @@
+Feature,Statistic,P_Value,Result
+tenure,0.9025522022219181,8.918541914030057e-49,Not Normally Distributed
+MonthlyCharges,0.9211348273856592,2.6761124200714535e-45,Not Normally Distributed
+TotalCharges,0.8584277871897817,3.0677102650229587e-55,Not Normally Distributed

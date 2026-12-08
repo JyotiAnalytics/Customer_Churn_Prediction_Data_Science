@@ -1,0 +1,4 @@
+Feature,T_Statistic,P_Value,Result
+tenure,-34.823818696312976,1.195494547260576e-232,Significant Difference
+MonthlyCharges,18.407526676414673,8.592449331547067e-73,Significant Difference
+TotalCharges,-18.767950751475944,2.0590752866916988e-75,Significant Difference

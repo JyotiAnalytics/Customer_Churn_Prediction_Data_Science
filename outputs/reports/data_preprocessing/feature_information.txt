@@ -1,0 +1,39 @@
+DATA PREPROCESSING FEATURE INFORMATION
+============================================================
+
+NUMERICAL FEATURES:
+- SeniorCitizen
+- tenure
+- MonthlyCharges
+- TotalCharges
+- IsSeniorCitizen
+- TotalServices
+- HasInternetService
+- IsMonthToMonth
+- IsLongTermContract
+- IsAutomaticPayment
+- AverageChargesPerTenureMonth
+
+CATEGORICAL FEATURES:
+- gender
+- Partner
+- Dependents
+- PhoneService
+- MultipleLines
+- InternetService
+- OnlineSecurity
+- OnlineBackup
+- DeviceProtection
+- TechSupport
+- StreamingTV
+- StreamingMovies
+- Contract
+- PaperlessBilling
+- PaymentMethod
+- TenureGroup
+- MonthlyChargeCategory
+- CustomerValueCategory
+
+TARGET COLUMN: Churn
+No = 0
+Yes = 1

@@ -1,0 +1,32 @@
+CUSTOMER CHURN OUTLIER ANALYSIS
+============================================================
+
+IQR METHOD RESULTS
+       Feature      Q1      Q3      IQR  Lower_Bound  Upper_Bound  Outlier_Count  Outlier_Percentage
+        tenure   9.000   55.00   46.000     -60.0000     124.0000              0                 0.0
+MonthlyCharges  35.500   89.85   54.350     -46.0250     171.3750              0                 0.0
+  TotalCharges 402.225 3786.60 3384.375   -4674.3375    8863.1625              0                 0.0
+
+Z-SCORE METHOD RESULTS
+       Feature  Outlier_Count  Outlier_Percentage
+        tenure              0                 0.0
+MonthlyCharges              0                 0.0
+  TotalCharges              0                 0.0
+
+OUTLIER ANALYSIS BY CHURN
+
+tenure
+       min  max   mean  median    std
+Churn                                
+No       0   72  37.57    38.0  24.11
+Yes      1   72  17.98    10.0  19.53
+MonthlyCharges
+         min     max   mean  median    std
+Churn                                     
+No     18.25  118.75  61.27   64.43  31.09
+Yes    18.85  118.35  74.44   79.65  24.67
+TotalCharges
+         min      max     mean   median      std
+Churn                                           
+No     18.80  8672.45  2552.88  1679.52  2327.59
+Yes    18.85  8684.80  1531.80   703.55  1890.82

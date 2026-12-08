@@ -1,0 +1,16 @@
+Feature,Chi2_Statistic,P_Value,Degrees_of_Freedom,Result
+gender,0.4840828822091383,0.48657873605618596,1,No Significant Association
+Partner,158.7333820309922,2.1399113440759935e-36,1,Significant Association
+Dependents,189.12924940423474,4.9249216612154196e-43,1,Significant Association
+PhoneService,0.9150329892546948,0.3387825358066928,1,No Significant Association
+MultipleLines,11.33044148319756,0.0034643829548773,2,Significant Association
+InternetService,732.309589667794,9.571788222840544e-160,2,Significant Association
+OnlineSecurity,849.9989679615965,2.6611496351765517e-185,2,Significant Association
+OnlineBackup,601.812790113409,2.0797592160864276e-131,2,Significant Association
+DeviceProtection,558.419369407389,5.505219496457244e-122,2,Significant Association
+TechSupport,828.1970684587394,1.4430840279998987e-180,2,Significant Association
+StreamingTV,374.2039433109813,5.528994485739183e-82,2,Significant Association
+StreamingMovies,375.6614793452656,2.667756755723681e-82,2,Significant Association
+Contract,1184.5965720837926,5.863038300673391e-258,2,Significant Association
+PaperlessBilling,258.27764906707307,4.073354668665985e-58,1,Significant Association
+PaymentMethod,648.1423274814,3.6823546520097993e-140,3,Significant Association

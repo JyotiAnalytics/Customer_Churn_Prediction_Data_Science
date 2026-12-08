@@ -1,0 +1,56 @@
+CUSTOMER CHURN STATISTICAL ANALYSIS
+============================================================
+
+NORMALITY TEST
+       Feature  Statistic      P_Value                   Result
+        tenure   0.902552 8.918542e-49 Not Normally Distributed
+MonthlyCharges   0.921135 2.676112e-45 Not Normally Distributed
+  TotalCharges   0.858428 3.067710e-55 Not Normally Distributed
+
+INDEPENDENT T-TEST
+       Feature  T_Statistic       P_Value                 Result
+        tenure   -34.823819 1.195495e-232 Significant Difference
+MonthlyCharges    18.407527  8.592449e-73 Significant Difference
+  TotalCharges   -18.767951  2.059075e-75 Significant Difference
+
+MANN-WHITNEY U TEST
+       Feature  U_Statistic       P_Value                 Result
+        tenure    2515538.0 2.419636e-208 Significant Difference
+MonthlyCharges    6003125.5  3.311628e-54 Significant Difference
+  TotalCharges    3367925.0  1.839623e-84 Significant Difference
+
+ANOVA TEST
+       Feature  F_Statistic      P_Value                 Result
+        tenure  2960.015118 0.000000e+00 Significant Difference
+MonthlyCharges    20.828045 9.575271e-10 Significant Difference
+  TotalCharges   928.428431 0.000000e+00 Significant Difference
+
+CHI-SQUARE TEST
+         Feature  Chi2_Statistic       P_Value  Degrees_of_Freedom                     Result
+          gender        0.484083  4.865787e-01                   1 No Significant Association
+         Partner      158.733382  2.139911e-36                   1    Significant Association
+      Dependents      189.129249  4.924922e-43                   1    Significant Association
+    PhoneService        0.915033  3.387825e-01                   1 No Significant Association
+   MultipleLines       11.330441  3.464383e-03                   2    Significant Association
+ InternetService      732.309590 9.571788e-160                   2    Significant Association
+  OnlineSecurity      849.998968 2.661150e-185                   2    Significant Association
+    OnlineBackup      601.812790 2.079759e-131                   2    Significant Association
+DeviceProtection      558.419369 5.505219e-122                   2    Significant Association
+     TechSupport      828.197068 1.443084e-180                   2    Significant Association
+     StreamingTV      374.203943  5.528994e-82                   2    Significant Association
+ StreamingMovies      375.661479  2.667757e-82                   2    Significant Association
+        Contract     1184.596572 5.863038e-258                   2    Significant Association
+PaperlessBilling      258.277649  4.073355e-58                   1    Significant Association
+   PaymentMethod      648.142327 3.682355e-140                   3    Significant Association
+
+PEARSON CORRELATION
+       Feature  Correlation       P_Value
+        tenure    -0.352229 7.999058e-205
+MonthlyCharges     0.193356  2.706646e-60
+  TotalCharges    -0.199037  7.508609e-64
+
+SPEARMAN CORRELATION
+       Feature  Correlation       P_Value
+        tenure    -0.367062 1.404617e-223
+MonthlyCharges     0.184743  4.132386e-55
+  TotalCharges    -0.232059  9.474864e-87

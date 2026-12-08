@@ -1,0 +1,28 @@
+CUSTOMER CHURN MULTIVARIATE ANALYSIS
+============================================================
+
+Dataset Shape: (7043, 20)
+
+Contract and Churn Group Analysis:
+                      Customer_Count  Average_Tenure  Average_MonthlyCharges  Average_TotalCharges
+Contract       Churn                                                                              
+Month-to-month No               2220           21.03                   61.46               1521.93
+               Yes              1655           14.02                   73.02               1164.46
+One year       No               1307           41.67                   62.51               2902.42
+               Yes               166           44.96                   85.05               4066.21
+Two year       No               1647           56.60                   60.01               3665.13
+               Yes                48           61.27                   86.78               5432.36
+
+Contract vs Churn Pivot Table:
+Churn              No    Yes
+Contract                    
+Month-to-month  61.46  73.02
+One year        62.51  85.05
+Two year        60.01  86.78
+
+Contract vs Internet Service Churn Rate:
+InternetService    DSL  Fiber optic     No
+Contract                                  
+Month-to-month   32.22        54.61  18.89
+One year          9.30        19.29   2.47
+Two year          1.91         7.23   0.78

@@ -1,0 +1,35 @@
+CUSTOMER CHURN FEATURE ENGINEERING REPORT
+============================================================
+
+Original Dataset Shape: (7043, 20)
+Featured Dataset Shape: (7043, 34)
+
+NEW FEATURES CREATED:
+- Partner_Binary
+- Dependents_Binary
+- PhoneService_Binary
+- PaperlessBilling_Binary
+- IsSeniorCitizen
+- TenureGroup
+- MonthlyChargeCategory
+- TotalServices
+- HasInternetService
+- IsMonthToMonth
+- IsLongTermContract
+- IsAutomaticPayment
+- AverageChargesPerTenureMonth
+- CustomerValueCategory
+
+FEATURE SUMMARY:
+        Partner_Binary  Dependents_Binary  PhoneService_Binary  PaperlessBilling_Binary  IsSeniorCitizen   TenureGroup MonthlyChargeCategory  TotalServices  HasInternetService  IsMonthToMonth  IsLongTermContract  IsAutomaticPayment  AverageChargesPerTenureMonth CustomerValueCategory
+count      7043.000000        7043.000000          7043.000000              7043.000000      7043.000000          7043                  7043    7043.000000         7043.000000     7043.000000         7043.000000         7043.000000                   7032.000000                  7043
+unique             NaN                NaN                  NaN                      NaN              NaN             4                     4            NaN                 NaN             NaN                 NaN                 NaN                           NaN                     4
+top                NaN                NaN                  NaN                      NaN              NaN  49-72 Months                  High            NaN                 NaN             NaN                 NaN                 NaN                           NaN             Low Value
+freq               NaN                NaN                  NaN                      NaN              NaN          2239                  2386            NaN                 NaN             NaN                 NaN                 NaN                           NaN                  2893
+mean          0.483033           0.299588             0.903166                 0.592219         0.162147           NaN                   NaN       4.146244            0.783331        0.550192            0.449808            0.435326                     64.799424                   NaN
+std           0.499748           0.458110             0.295752                 0.491457         0.368612           NaN                   NaN       2.312720            0.412004        0.497510            0.497510            0.495835                     30.185891                   NaN
+min           0.000000           0.000000             0.000000                 0.000000         0.000000           NaN                   NaN       1.000000            0.000000        0.000000            0.000000            0.000000                     13.775000                   NaN
+25%           0.000000           0.000000             1.000000                 0.000000         0.000000           NaN                   NaN       2.000000            1.000000        0.000000            0.000000            0.000000                     36.179891                   NaN
+50%           0.000000           0.000000             1.000000                 1.000000         0.000000           NaN                   NaN       4.000000            1.000000        1.000000            0.000000            0.000000                     70.373239                   NaN
+75%           1.000000           1.000000             1.000000                 1.000000         0.000000           NaN                   NaN       6.000000            1.000000        1.000000            1.000000            1.000000                     90.179560                   NaN
+max           1.000000           1.000000             1.000000                 1.000000         1.000000           NaN                   NaN       9.000000            1.000000        1.000000            1.000000            1.000000                    121.400000                   NaN
